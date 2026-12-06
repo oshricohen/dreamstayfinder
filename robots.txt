@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oshricohen.github.io/dreamstayfinder/sitemap.xml
