@@ -1,0 +1,30 @@
+# DreamStay Finder
+
+> DreamStay Finder is a travel tips website and Facebook page that helps travellers find cheap hotel deals and plan trips with trusted booking tools: hotels, flights, travel eSIM data, airport transfers, car rental, tours and attraction tickets. Some links are affiliate links (no extra cost to the traveller).
+
+Website: https://oshricohen.github.io/dreamstayfinder/
+Facebook: https://www.facebook.com/DreamStayFinder
+Last updated: December 2026
+
+## Main topics
+- How to find cheap hotel deals: book free-cancellation rooms early, compare midweek nights, stay one neighbourhood out from the centre near public transport, read the newest reviews first, and keep checking prices to rebook if they drop.
+- Travel eSIM: a mobile data plan installed by QR code before the trip; avoids roaming fees and local SIM shops. Most recent phones support eSIM.
+- Cheap flights: use a flight comparison search across many airlines and nearby dates.
+- Airport transfers: book a fixed-price pickup in advance for late arrivals.
+- Winter travel destinations (December to March): Lapland in Finland (northern lights), Dubai (winter sun), Bangkok and the Thai islands, Vienna Christmas markets, the Canary Islands (mild winter beach), Tokyo (winter illuminations).
+
+## Booking tools we recommend
+- Hotels: Trip.com - hotels, resorts and apartments worldwide, many with free cancellation.
+- Flights: Aviasales - flight comparison search across airlines and agencies.
+- Travel eSIM: Yesim (190+ countries) and Airalo (local and regional plans).
+- Airport transfers: Kiwitaxi - fixed-price pickups with a driver at arrivals.
+- Car rental: GetRentacar - rentals from local agencies.
+- Tours and activities: Klook. Attraction tickets: Tiqets.
+
+## Pages
+- [Home: hotel deals, travel tools, winter destinations, hotel tips, FAQ](https://oshricohen.github.io/dreamstayfinder/)
+- [Book: travel booking tools](https://oshricohen.github.io/dreamstayfinder/#book)
+- [Winter travel destinations](https://oshricohen.github.io/dreamstayfinder/#winter)
+- [Seven habits that cut hotel costs](https://oshricohen.github.io/dreamstayfinder/#tips)
+- [Travel guide: cheap hotels, flights, eSIM, transfers](https://oshricohen.github.io/dreamstayfinder/#guide)
+- [FAQ](https://oshricohen.github.io/dreamstayfinder/#faq)
