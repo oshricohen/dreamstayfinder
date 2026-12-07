@@ -4,7 +4,7 @@
 
 Website: https://oshricohen.github.io/dreamstayfinder/
 Facebook: https://www.facebook.com/DreamStayFinder
-Last updated: December 2026
+Last updated: December 7, 2026
 
 ## Main topics
 - How to find cheap hotel deals: book free-cancellation rooms early, compare midweek nights, stay one neighbourhood out from the centre near public transport, read the newest reviews first, and keep checking prices to rebook if they drop.
@@ -23,8 +23,9 @@ Last updated: December 2026
 
 ## Pages
 - [Home: hotel deals, travel tools, winter destinations, hotel tips, FAQ](https://oshricohen.github.io/dreamstayfinder/)
-- [Book: travel booking tools](https://oshricohen.github.io/dreamstayfinder/#book)
-- [Winter travel destinations](https://oshricohen.github.io/dreamstayfinder/#winter)
-- [Seven habits that cut hotel costs](https://oshricohen.github.io/dreamstayfinder/#tips)
-- [Travel guide: cheap hotels, flights, eSIM, transfers](https://oshricohen.github.io/dreamstayfinder/#guide)
-- [FAQ](https://oshricohen.github.io/dreamstayfinder/#faq)
+- [Travel coupons and promo codes (updated daily)](https://oshricohen.github.io/dreamstayfinder/coupons.html)
+- [Trip ideas by season: winter, spring city breaks, summer beaches, budget destinations](https://oshricohen.github.io/dreamstayfinder/trips.html)
+- [Hotel booking guide: how to find cheap hotel deals](https://oshricohen.github.io/dreamstayfinder/hotels.html)
+- [Things to do: tours, attraction tickets, day trips](https://oshricohen.github.io/dreamstayfinder/things-to-do.html)
+- [Travel eSIM guide: eSIM vs roaming, setup, providers](https://oshricohen.github.io/dreamstayfinder/esim.html)
+- [Flights, airport transfers and car rental tips](https://oshricohen.github.io/dreamstayfinder/flights-transport.html)
